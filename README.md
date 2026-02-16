@@ -1,2 +1,2 @@
-# digiFLUX_produktkatalog-
+# digiFLUX_produktkatalog
 digiFLUX Produktkatalog  
